@@ -1,0 +1,6 @@
+{
+  "name": "Mithai, Chikki & Cotton Candy Boutique",
+  "description": "An interactive Indian sweets shop with customizable cotton candy floss, artisanal chikki, custom festive gift box packaging, and online order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
